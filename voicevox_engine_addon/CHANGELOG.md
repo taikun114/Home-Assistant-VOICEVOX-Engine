@@ -1,6 +1,9 @@
 # VOICEVOX Engine App Changelog
 **English** | [日本語](https://github.com/taikun114/Home-Assistant-VOICEVOX-Engine/blob/main/docs/CHANGELOG-ja.md)
 
+## 1.9.0
+- Update VOICEVOX Engine version to [0.27.0](https://github.com/VOICEVOX/voicevox_engine/releases/tag/0.27.0)
+
 ## 1.8.0
 - Update VOICEVOX Engine version to [0.26.1](https://github.com/VOICEVOX/voicevox_engine/releases/tag/0.26.1)
 
