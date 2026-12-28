@@ -2,6 +2,8 @@
 [English](/voicevox_engine_addon/CHANGELOG.md) | **日本語**
 
 ## 1.9.0
+- 1.9.0-b1と同じ
+  - VOICEVOX エンジンのバージョンを[0.27.0](https://github.com/VOICEVOX/voicevox_engine/releases/tag/0.27.0)に更新
 
 ### 1.9.0-b1
 - VOICEVOX エンジンのバージョンを[0.27.0](https://github.com/VOICEVOX/voicevox_engine/releases/tag/0.27.0)に更新
